@@ -1,0 +1,10 @@
+Road Sign Detection Results - test_road_signs
+==================================================
+
+Total detections: 1
+
+Detection 1:
+  Class: Height Limit 5-7m (ID: 4)
+  Confidence: 0.5570
+  Bounding Box: [247.69, 298.82, 353.04, 400.61]
+

@@ -1,0 +1,2 @@
+detection_id,class_id,class_name,confidence,x1,y1,x2,y2,width,height
+1,4,Height Limit 5-7m,0.557,247.69,298.82,353.04,400.61,105.35,101.79
